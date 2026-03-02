@@ -11,9 +11,9 @@ namespace GaleriaDeFotos.Controllers
     public class PhotosController : ControllerBase
     {
         private readonly HttpClient _httpClient;
-        public PhotosController(HttpClient httpClient)
+        public PhotosController()
         {
-            _httpClient = new();
+            _httpClient = new HttpClient();
             _httpClient.BaseAddress = new Uri("https://jsonplaceholder.typicode.com");
         }
 
